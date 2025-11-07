@@ -2,7 +2,7 @@
 
 O sistema foi desenvolvido para atender integralmente os seguintes **Requisitos Não Funcionais**, garantindo **qualidade, confiabilidade e manutenibilidade** do backend (APIs).  
 
-## 🛠️ Lista de Requisitos Não Funcionais
+## Lista de Requisitos Não Funcionais
 
 1. **RNF01 – Performance**  
 Resposta da API em até **500ms** para 95% dos endpoints em ambiente de teste local.
