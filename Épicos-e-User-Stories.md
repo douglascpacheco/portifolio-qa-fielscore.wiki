@@ -1,4 +1,4 @@
-# ⚽ FielScore – Épicos e User Stories
+# ⚽ Fiel Score – Épicos e User Stories
 
 > Esta página documenta os épicos e user stories do FielScore, organizados por módulo, seguindo práticas de gerenciamento ágil e rastreabilidade para testes.
 
