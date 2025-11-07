@@ -1,18 +1,18 @@
 # ⚫⚪ Fiel Score ⚪⚫ – Wiki do Projeto de Portfólio
 
 ## 🏟️ Apresentação do Projeto
-O **Fiel Score** é um projeto de portfólio pessoal que demonstra minhas habilidades em **análise de requisitos, planejamento, testes de software e documentação**, além de **desenvolvimento de API com apoio da IA Generativa 🤖**.  
+O **Fiel Score** é um projeto de portfólio pessoal que demonstra minhas habilidades em **análise de requisitos, planejamento, testes de software e documentação**, além de **desenvolvimento de API com apoio da IA Generativa**.  
 
-O sistema foi desenvolvido para **controle de presença de torcedores nos jogos do Corinthians ⚽**, incluindo registro de frequências, cálculo de pontuação de fidelidade e geração de estatísticas de participação 📊.
+O sistema foi desenvolvido para **controle de presença de torcedores nos jogos do Corinthians**, incluindo registro de frequências, cálculo de pontuação de fidelidade e geração de estatísticas de participação.
 
-Este projeto evidencia boas práticas em **organização de requisitos, rastreabilidade, planejamento de testes e qualidade de software**, servindo como referência para **processos seletivos** e apresentação de competências técnicas 💼.
+Este projeto evidencia boas práticas em **organização de requisitos, rastreabilidade, planejamento de testes e qualidade de software**, servindo como referência para **processos seletivos** e apresentação de competências técnicas.
 
 ---
 
 ## 🎯 Objetivos do Projeto
-- ⚡ Gerenciar torcedores e jogos de forma organizada.  
-- 📝 Registrar presença em partidas e calcular pontuação de fidelidade.  
-- 📊 Fornecer visualização de estatísticas de participação.
+- Gerenciar torcedores e jogos de forma organizada.  
+- Registrar presença em partidas e calcular pontuação de fidelidade.  
+- Fornecer visualização de estatísticas de participação.
 
 ---
 
@@ -21,7 +21,7 @@ O projeto seguiu etapas de **planejamento, análise, desenvolvimento, testes e d
 
 1. **🗂️ Planejamento** – Estruturação do projeto e definição de objetivos.  
 2. **📋 Análise de Requisitos** – Identificação de funcionalidades, regras de negócio e critérios de aceitação.  
-3. **💻 Desenvolvimento** – Implementação da API e funcionalidades do sistema com apoio da **IA Generativa 🤖**.  
+3. **💻 Desenvolvimento** – Implementação da API e funcionalidades do sistema com apoio da **IA Generativa**.  
 4. **🧪 Testes** – Validação de funcionalidades, fluxos e regras de negócio.  
 5. **📚 Documentação** – Organização de toda a informação do projeto em uma Wiki clara e rastreável.
 
@@ -43,5 +43,5 @@ Aqui você encontra os principais documentos do projeto:
 ## 📌 Observações
 - O Fiel Score é um **projeto de portfólio pessoal**, voltado para demonstrar competências técnicas e visão de qualidade.  
 - Todo o projeto, artefatos e metodologia seguiram os **módulos ensinados na Mentoria 2.0 do Júlio de Lima**: [https://mentoria.juliodelima.com.br/](https://mentoria.juliodelima.com.br/)  
-- O uso da **IA Generativa 🤖** ajudou a construir a API e apoiar a organização dos testes.  
+- O uso da **IA Generativa** ajudou a construir a API e apoiar a organização dos testes.  
 - Este projeto pode ser utilizado como referência em entrevistas ou processos seletivos, mostrando **habilidades em QA, planejamento, desenvolvimento de API e gestão de sistemas**.
