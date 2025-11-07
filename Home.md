@@ -25,8 +25,6 @@ O projeto seguiu etapas de **planejamento, análise, desenvolvimento, testes e d
 4. **Testes** – Validação de funcionalidades, fluxos e regras de negócio.  
 5. **Documentação** – Organização de toda a informação do projeto em uma Wiki.
 
-💡 Todo o projeto, artefatos e metodologia seguiram os **módulos ensinados na Mentoria 2.0 do Júlio de Lima**: [https://mentoria.juliodelima.com.br/](https://mentoria.juliodelima.com.br/)
-
 ---
 
 ### 📑 Documentação Principal
@@ -43,7 +41,7 @@ Bem-vinda à documentação do Fiel Score! Aqui você encontra os principais doc
 ---
 
 ## Observações
-- O FielScore é um **projeto de portfólio pessoal**, voltado para demonstrar competências técnicas e visão de qualidade.  
-- Todos os artefatos seguem **boas práticas de desenvolvimento e QA**, conforme módulos da **Mentoria 2.0 do Júlio de Lima**.  
+- O Fiel Score é um **projeto de portfólio pessoal**, voltado para demonstrar competências técnicas e visão de qualidade.
+- Todo o projeto, artefatos e metodologia seguiram os **módulos ensinados na Mentoria 2.0 do Júlio de Lima**: [https://mentoria.juliodelima.com.br/](https://mentoria.juliodelima.com.br/) 
 - O uso da **IA Generativa** ajudou a construir a API.  
 - Este projeto pode ser utilizado como referência em entrevistas ou processos seletivos, mostrando **habilidades em QA, planejamento, desenvolvimento de API e gestão de sistemas**.
