@@ -1,23 +1,45 @@
-# Plano e Estratégia de Testes Adaptada
+# ⚽ Fiel Score — Plano e Estratégia de Testes Adaptada
 **Baseado na ISO-29119-3**
 
 ---
 
 ## 1. Épico e Estimativa Geral de Esforço em Testes
 **Épico:** Gestão completa do FielScore — autenticação, cadastro de torcedores, registro de presenças, estatísticas de fidelidade e gerenciamento de jogos.  
-**Estimativa Geral de Esforço:** Aproximadamente 47 casos de teste detalhados, estimativa de 3 dias para execução completa com testes funcionais e integração.
+**Capacidade da Sprint (15 dias)**: 120h
+
+🎯 **Critérios de Priorização**:
+* Impacto no Negócio (Alta / Média / Baixa)  
+* Probabilidade de Ocorrência do Defeito (Alta / Média / Baixa)  
+* Criticidade Técnica / Segurança (Alta / Média / Baixa)
+
+## Estimativa Geral de Esforço
+
+| Atividade | Esforço (h) | Observação |
+|-----------|------------|------------|
+| 📝 Planejamento Testes | 10h | Revisão de casos existentes, definição de cenários, alinhamento de prioridades |
+| 🖱️ Testes Funcionais Manuais | 40h | Execução de casos de teste detalhados: login, torcedores, jogos, frequências |
+| 🔍 Testes Exploratórios | 15h | Explorar fluxos não cobertos, validar exceções e erros inesperados |
+| ⚙️ Testes Não-Funcionais | 8h | Performance básica, carga simples, validação de limites e tempos de resposta |
+| 🤖 Automação | 20h | Scripts de teste automatizado para login, torcedores, jogos e frequências |
+| 🐞 Reporte e registro de defeitos | 5h | Documentação, gravação de evidências, criação de bugs no sistema de rastreio |
+| 🤝 Apoio ao time, refinamento, análise de defeitos, regressivo | 22h | Participação em daily, reuniões de refinamento, testes regressivos em correções |
+
+**Total:** 120h
 
 ---
 
-## 2. User Stories e Estimativa de Esforço em Testes
+## 2. Estimativa de Esforço em Testes
 
-| Código | Descrição | Esforço |
-|--------|-----------|---------|
-| US001  | Autenticação do torcedor (login com credenciais válidas e inválidas) | 2 CTs |
-| US002  | Cadastro de torcedor e administrador, validação de duplicidade e perfil | 9 CTs |
-| US003  | Gestão de jogos: criação, listagem, atualização e exclusão | 12 CTs |
-| US004  | Registro de presença (frequência) com cálculo de pontuação e restrições | 14 CTs |
-| US005  | Visualização de frequências e estatísticas de fidelidade | 10 CTs |
+### 2.1 Por Épico
+Épico | Descrição | ⏱️ Esforço (h)
+---|---|---
+Autenticação | Login válido e inválido, token JWT | 6
+Torcedores | Cadastro, listagem, busca, exclusão, permissões | 10
+Jogos | Criação, listagem, atualização, exclusão, duplicidade | 10
+Frequência | Registro de presença, duplicidade, pontuação | 8
+Estatísticas | Visualização de fidelidade, includeStats | 6
+
+➡️ Total: 40h  
 
 ---
 
@@ -107,3 +129,13 @@
 | Carga | Executar múltiplos registros simultâneos | Sistema não falhar e manter integridade |
 | Segurança | Acesso sem token JWT | 401 Unauthorized |
 | Segurança | Acesso com token de perfil inadequado | 403 Forbidden |
+
+---
+
+## 6. Riscos e Mitigações
+| Risco | Impacto | Mitigação |
+|-------|---------|-----------|
+| Banco em memória não persistente | Alto | Recriar dados antes de cada teste, usar fixtures JSON |
+| Erros de autenticação | Médio | Validar token JWT e testes de acesso restrito |
+| Dados duplicados em testes | Médio | Limpar arrays e usar dados únicos por teste |
+| Dependência de ambiente local | Médio | Garantir versão Node.js consistente e .env configurado |
