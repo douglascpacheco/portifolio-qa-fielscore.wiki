@@ -35,7 +35,9 @@ Aqui você encontra os principais documentos do projeto:
 - [🗂️ Épicos e User Stories](https://github.com/douglascpacheco/portifolio-qa-fielscore/wiki/%C3%89picos-e-User-Stories)  
 - [📌 Critérios de Aceite](https://github.com/douglascpacheco/portifolio-qa-fielscore/wiki/Crit%C3%A9rios-de-Aceite)  
 - [🎯 Plano de Testes](https://github.com/douglascpacheco/portifolio-qa-fielscore/wiki/Plano-de-Teste)  
-- [📋 Casos de Testes](https://github.com/douglascpacheco/portifolio-qa-fielscore/wiki/Casos-de-Teste)  
+- [📋 Casos de Testes](https://github.com/douglascpacheco/portifolio-qa-fielscore/wiki/Casos-de-Teste)
+- [💻 Código de Testes](https://github.com/douglascpacheco/portifolio-qa-fielscore/tree/main/test)
+- [🚀 Pipeline e Integração Contínua](https://github.com/douglascpacheco/portifolio-qa-fielscore/actions) 
 - [🐞 Registro de Incidentes](https://github.com/douglascpacheco/portifolio-qa-fielscore/issues)
 
 ---
