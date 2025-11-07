@@ -28,7 +28,7 @@ O projeto seguiu etapas de **planejamento, análise, desenvolvimento, testes e d
 ---
 
 ### 📑 Documentação Principal
-Bem-vinda à documentação do Fiel Score! Aqui você encontra os principais documentos do projeto:
+Aqui você encontra os principais documentos do projeto:
 
 - [👗 Requisitos Funcionais](Requisitos_Funcionais.md)  
 - [🛠️ Requisitos Não Funcionais](Requisitos_Nao_Funcionais.md)  
