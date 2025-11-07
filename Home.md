@@ -1,4 +1,4 @@
-# ⚫⚪ Fiel Score ⚫⚪ – Wiki do Projeto de Portfólio
+# ⚫⚪ Fiel Score ⚪⚫ – Wiki do Projeto de Portfólio
 
 ## Apresentação do Projeto
 O **Fiel Score** é um projeto de portfólio pessoal que demonstra minhas habilidades em **análise de requisitos, planejamento, testes de software e documentação**, além de **desenvolvimento de API com apoio da IA Generativa**.  
