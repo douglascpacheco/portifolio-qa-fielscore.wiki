@@ -25,7 +25,7 @@
 | US | Descrição | Prioridade | Critérios de Aceite |
 |----|-----------|------------|-------------------|
 | **US06** | Criar jogo | 🔴 Alta | • CA06.1 – Apenas admin pode criar.<br>• CA06.2 – Campos obrigatórios preenchidos.<br>• CA06.3 – Jogo duplicado retorna 409.<br>• CA06.4 – Criação bem-sucedida retorna 201. |
-| **US07** | Listar jogos | 🟠 Média | • CA07.1 – Qualquer usuário pode listar.<br>• CA07.2 – Filtros retornam resultados corretos.<br>• CA07.3 – Status 200 e array de jogos. |
+| **US07** | Listar jogos | 🟡 Baixa| • CA07.1 – Qualquer usuário pode listar.<br>• CA07.2 – Filtros retornam resultados corretos.<br>• CA07.3 – Status 200 e array de jogos. |
 | **US08** | Atualizar jogo | 🔴 Alta | • CA08.1 – Apenas admin.<br>• CA08.2 – Jogo inexistente retorna 404.<br>• CA08.3 – Atualização bem-sucedida retorna 200.<br>• CA08.4 – Conflito de jogo existente retorna 409. |
 | **US09** | Deletar jogo | 🔴 Alta | • CA09.1 – Apenas admin.<br>• CA09.2 – Jogo inexistente retorna 404.<br>• CA09.3 – Exclusão bem-sucedida retorna 204. |
 
