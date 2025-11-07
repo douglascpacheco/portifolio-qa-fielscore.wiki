@@ -1,42 +1,37 @@
-❣️⚫ FielScore – Requisitos Não Funcionais (RNF) ❣️⚪
-O sistema foi desenvolvido para atender integralmente os seguintes requisitos:
+# ❣️⚫ FielScore – Requisitos Não Funcionais (RNF) ❣️⚪
 
-🛠️ Lista de Requisitos Não Funcionais
+> Documento em Markdown para subir na Wiki do GitHub.  
 
-1. RNF01 – Performance:
-O sistema deve responder às requisições da API em até 500ms para 95% dos endpoints em ambiente de teste local.
+O sistema foi desenvolvido para atender integralmente os seguintes **Requisitos Não Funcionais**, garantindo **qualidade, confiabilidade e manutenibilidade** do backend (APIs).  
 
-2. RNF02 – Segurança:
-- Autenticação via JWT para todas as rotas protegidas.
-- Validação de perfil de acesso (torcedor/admin) para restrição de operações.
-- Nenhum dado sensível (senha) deve ser retornado em respostas da API.
+> Observação: nesta etapa do projeto, será entregue **apenas o backend (APIs)**. O frontend será implementado futuramente, garantindo integração completa com a interface de usuário.
 
-3. RNF03 – Confiabilidade:
-- Registro de presença e cadastro de torcedores/jogos devem ser persistidos corretamente na memória enquanto a aplicação estiver rodando.
+---
+
+## 🛠️ Lista de Requisitos Não Funcionais
+
+**RNF01 – Performance**  
+- Resposta da API em até **500ms** para 95% dos endpoints em ambiente de teste local.
+
+**RNF02 – Segurança**  
+- Autenticação via **JWT** para todas as rotas protegidas.  
+- Validação de perfil de acesso (**torcedor/admin**) para restrição de operações.  
+- Nenhum dado sensível, como senha, deve ser retornado nas respostas da API.
+
+**RNF03 – Confiabilidade**  
+- Registro de presença e cadastro de torcedores/jogos persistidos corretamente na memória enquanto a aplicação estiver rodando.  
 - Evitar duplicidade de dados (torcedor, jogos, presenças).
 
-4. RNF04 – Usabilidade:
-- Endpoints devem retornar mensagens de erro claras e padronizadas.
-- Estrutura JSON consistente em todas as respostas.
+**RNF04 – Usabilidade**  
+- Endpoints devem retornar **mensagens de erro claras e padronizadas**.  
+- Estrutura **JSON consistente** em todas as respostas.
 
-5. RNF05 – Portabilidade:
-- Sistema deve rodar em Node.js (versão LTS) e ser executável em Windows, Linux e MacOS.
+**RNF05 – Portabilidade**  
+- Sistema deve rodar em **Node.js (LTS)** e ser executável em **Windows, Linux e MacOS**.  
 - Variáveis de ambiente configuráveis via `.env`.
 
-6. RNF06 – Escalabilidade:
-- Estrutura do backend modularizada para facilitar inclusão futura de banco persistente ou novas funcionalidades.
+**RNF06 – Escalabilidade**  
+- Backend modularizado para facilitar inclusão futura de **banco persistente** ou novas funcionalidades.
 
-7. RNF07 – Manutenibilidade:
-- Código organizado em rotas, controllers, services e models.
-- Testes automatizados implementados com Mocha, Chai e Supertest para facilitar regressão.
-
-8. RNF08 – Disponibilidade:
-- API deve estar disponível sempre que o servidor estiver rodando.
-- Logs de execução para rastrear falhas durante testes.
-
-9. RNF09 – Compatibilidade:
-- Testes automatizados devem ser compatíveis com Mocha e geração de relatórios via Mochawesome.
-- Documentação via Swagger acessível em `/swagger`.
-
-10. RNF10 – Internacionalização (futuro):
-- Estrutura preparada para tradução de mensagens de resposta, caso necessário.
+**RNF07 – Manutenibilidade**  
+- Código organizado em **rotas, controll**
