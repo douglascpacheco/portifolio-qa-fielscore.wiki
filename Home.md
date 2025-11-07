@@ -3,9 +3,7 @@
 ## 🏟️ Apresentação do Projeto
 O **Fiel Score** é um projeto de portfólio pessoal que demonstra minhas habilidades em **análise de requisitos, planejamento, testes de software e documentação**, além de **desenvolvimento de API com apoio da IA Generativa**.  
 
-Nesta etapa do projeto, será entregue apenas o backend (APIs), responsável pelo controle de presença de torcedores nos jogos do Corinthians, incluindo registro de frequências, cálculo de pontuação de fidelidade e geração de estatísticas de participação.
-
-O front-end será implementado futuramente, garantindo uma integração completa entre backend e interface de usuário.
+O sistema foi desenvolvido para controle de presença de torcedores nos jogos do Corinthians, incluindo registro de frequências, cálculo de pontuação de fidelidade e geração de estatísticas de participação.
 
 Este projeto evidencia boas práticas em **organização de requisitos, rastreabilidade, planejamento de testes e qualidade de software**, servindo como referência para **processos seletivos** e apresentação de competências técnicas.
 
