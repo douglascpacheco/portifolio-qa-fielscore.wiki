@@ -31,12 +31,12 @@ O projeto seguiu etapas de **planejamento, análise, desenvolvimento, testes e d
 Aqui você encontra os principais documentos do projeto:
 
 - [📝 Requisitos Funcionais](https://github.com/douglascpacheco/portifolio-qa-fielscore/wiki/Requisitos-Funcionais)  
-- [🛠️ Requisitos Não Funcionais](Requisitos_Nao_Funcionais.md)  
-- [🗂️ Épicos e User Stories](Epicos_e_User_Stories.md)  
-- [📌 Critérios de Aceite](Criterios_de_Aceite.md)  
-- [🎯 Plano de Testes](Plano_de_Testes.md)  
-- [📋 Casos de Testes](Casos_de_Testes.md)  
-- [🐞 Registro de Incidentes](Registro_de_Incidentes.md)
+- [🛠️ Requisitos Não Funcionais](https://github.com/douglascpacheco/portifolio-qa-fielscore/wiki/Requisitos-N%C3%A3o-Funcionais)  
+- [🗂️ Épicos e User Stories](https://github.com/douglascpacheco/portifolio-qa-fielscore/wiki/%C3%89picos-e-User-Stories)  
+- [📌 Critérios de Aceite](https://github.com/douglascpacheco/portifolio-qa-fielscore/wiki/Crit%C3%A9rios-de-Aceite)  
+- [🎯 Plano de Testes](https://github.com/douglascpacheco/portifolio-qa-fielscore/wiki/Plano-de-Teste)  
+- [📋 Casos de Testes](https://github.com/douglascpacheco/portifolio-qa-fielscore/wiki/Casos-de-Teste)  
+- [🐞 Registro de Incidentes](https://github.com/douglascpacheco/portifolio-qa-fielscore/issues)
 
 ---
 
