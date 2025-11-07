@@ -92,4 +92,200 @@ Baseado na ISO-29119-3.
 
 | Passo | Ação | Resultado Esperado |
 |-------|------|------------------|
-| 1 | POST /torcedores com nr_ft repet_
+| 1 | POST /torcedores com nr_ft repetido | 409 Conflict |
+
+---
+
+### CT09 – Campo obrigatório ausente no cadastro 🟠
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | POST sem um dos campos obrigatórios | 400 Bad Request |
+
+---
+
+### CT10 – Listar apenas o próprio cadastro quando perfil torcedor 🔴
+**Rastreabilidade:** RN – Restrição por perfil.  
+**Pré-Condições:** Token de torcedor comum.  
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | GET /torcedores com token torcedor | Retornar somente seus dados |
+
+---
+
+### CT11 – Listar todos os torcedores (admin) 🔴
+**Pré-Condições:** Token admin.  
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | GET /torcedores | Listar todos os cadastros |
+
+---
+
+### CT12 – Buscar torcedor por ID (admin ou dono) 🟠
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | GET /torcedores/{id} | Retornar dados do torcedor |
+
+---
+
+### CT13 – Impedir acesso a dados de outro torcedor (perfil torcedor) 🔴
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | GET /torcedores/{id} com ID de outro torcedor | 403 Forbidden |
+
+---
+
+### CT14 – Deletar torcedor (somente admin) 🔴
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | DELETE /torcedores/{id} com token admin | 200 OK |
+| 2 | Validar corpo | Torcedor removido com sucesso. |
+
+---
+
+### CT15 – Impedir deletar torcedor sem permissão 🟠
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | DELETE /torcedores/{id} com token torcedor | 403 Forbidden |
+
+---
+
+## ✅ 3. JOGOS
+
+### CT16 – Criar jogo (somente admin) 🔴
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | POST /jogos com token admin | 201 |
+
+---
+
+### CT17 – Impedir criação de jogo duplicado 🔴
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | POST jogo com mesmo nome/data | 409 – Jogo já cadastrado. |
+
+---
+
+### CT18 – Listar jogos (acesso público) 🟢
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | GET /jogos sem token | 200 e lista de jogos |
+
+---
+
+### CT19 – Atualizar jogo (admin) 🔴
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | PUT /jogos/{id} | 200 OK |
+
+---
+
+### CT20 – Impedir atualização sem permissão 🟠
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | PUT com token de torcedor | 403 Forbidden |
+
+---
+
+### CT21 – Deletar jogo (admin) 🔴
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | DELETE /jogos/{id} | 200 OK |
+
+---
+
+## ✅ 4. PRESENÇAS
+
+### CT22 – Registrar presença válida (torcedor ou admin) 🔴
+**Rastreabilidade:** RF-PRE-01  
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | POST /presencas com id_torcedor e id_jogo válidos | 201 Created |
+| 2 | Validar pontuação | Deve retornar pontos conforme regra de negócio |
+
+---
+
+### CT23 – Impedir presença duplicada no mesmo jogo 🔴
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | POST segunda presença para o mesmo torcedor/jogo | 409 – Presença já registrada |
+
+---
+
+### CT24 – Torcedor só pode registrar para si 🔴
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | POST presença com id_torcedor diferente do token | 403 Forbidden |
+
+---
+
+### CT25 – Admin pode registrar para qualquer torcedor 🟠
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | POST presença com token admin e outro torcedor | 201 Created |
+
+---
+
+## ✅ 5. FREQUÊNCIAS / ESTATÍSTICAS
+
+### CT26 – Listar frequências de todos os torcedores (admin) 🔴
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | GET /frequencias com token admin | Retornar lista completa |
+
+---
+
+### CT27 – Listar somente suas frequências (torcedor) 🔴
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | GET /frequencias com token torcedor | Retornar apenas suas presenças |
+
+---
+
+### CT28 – Calcular corretamente pontuação de FT 🔴
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | Registrar presença com tipo_ingresso = "FT" | Pontos esperados: 20 |
+
+---
+
+### CT29 – Calcular pontuação de inteira 🟠
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | tipo_ingresso = "inteira" | Pontos esperados: 15 |
+
+---
+
+### CT30 – Calcular pontuação de meia 🟢
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | tipo_ingresso = "meia" | Pontos esperados: 10 |
+
+---
+
+### CT31 – Exibir categoria de fidelidade correta 🔴
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | Consultar /frequencias | Exibir categoria conforme pontuação total:<br>• Até 30 → Fazendinha<br>• 31–60 → Pacaembu<br>• >60 → Itaquera |
