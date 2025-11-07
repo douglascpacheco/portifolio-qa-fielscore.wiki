@@ -1,4 +1,4 @@
-# ⚽ Fiel Score – Critérios de Aceite e Rastreabilidade
+# ⚽ Fiel Score – Critérios de Aceite
 ---
 
 ## ⚫ ÉPICO 01 – Autenticação
