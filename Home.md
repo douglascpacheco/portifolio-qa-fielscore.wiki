@@ -30,7 +30,7 @@ O projeto seguiu etapas de **planejamento, análise, desenvolvimento, testes e d
 ## 📑 Documentação Principal
 Aqui você encontra os principais documentos do projeto:
 
-- [👗 Requisitos Funcionais](Requisitos_Funcionais.md)  
+- [📝 Requisitos Funcionais](Requisitos_Funcionais.md)  
 - [🛠️ Requisitos Não Funcionais](Requisitos_Nao_Funcionais.md)  
 - [🧩 Épicos e User Stories](Epicos_e_User_Stories.md)  
 - [📌 Critérios de Aceite](Criterios_de_Aceite.md)  
