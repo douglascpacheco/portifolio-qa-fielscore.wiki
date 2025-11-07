@@ -42,7 +42,7 @@ Aqui você encontra os principais documentos do projeto:
 
 ## 📌 Observações
 - O Fiel Score é um **projeto de portfólio pessoal**, voltado para demonstrar competências técnicas e visão de qualidade.
-- Nesta etapa, o projeto entrega apenas o backend (APIs); o front-end será implementado futuramente para completar a integração com a interface do usuário.  
+- Nesta etapa, o projeto comtempla apenas o backend (APIs); o front-end será implementado futuramente para completar a integração com a interface do usuário.  
 - Todo o projeto, artefatos e metodologia seguiram os **módulos ensinados na Mentoria 2.0 do Júlio de Lima**: [https://mentoria.juliodelima.com.br/](https://mentoria.juliodelima.com.br/)  
 - O uso da **IA Generativa** ajudou a construir a API e apoiar na formatação da Wiki.  
 - Este projeto pode ser utilizado como referência em entrevistas ou processos seletivos, mostrando **habilidades em QA, planejamento, desenvolvimento de API e gestão de sistemas**.
