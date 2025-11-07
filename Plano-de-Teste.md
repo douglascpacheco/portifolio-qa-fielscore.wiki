@@ -1,11 +1,13 @@
-# 📋 Plano de Teste - FielScore
+# ⚽ Fiel Score - Plano de Teste
+
+---
 
 ## 1. Identificação do Projeto
 - **Nome do Projeto:** FielScore
-- **Descrição:** Sistema de controle de frequência de torcedores nos jogos do Corinthians, com cadastro de torcedores, registro de presenças, estatísticas de fidelidade e autenticação JWT.
+- **Descrição:** Sistema de controle de frequência de torcedores nos jogos do Corinthians.
 - **Versão do Sistema:** 1.0.0
 - **Data:** 06/11/2025
-- **Responsável pelo QA:** [Nome do QA]
+- **Responsável pelo QA:** Douglas Pacheco
 
 ---
 
@@ -13,7 +15,6 @@
 - Garantir que todas as funcionalidades do FielScore funcionem conforme requisitos funcionais e regras de negócio.
 - Validar a integridade dos endpoints da API.
 - Assegurar que o sistema trate corretamente erros, duplicidades e regras de acesso (torcedor/admin).
-- Gerar evidências e relatórios de qualidade para tomada de decisão da gerência técnica.
 
 ---
 
@@ -58,7 +59,7 @@
   - Validação de acesso baseado em token JWT
   - Restrições de perfil (torcedor/admin)
 - **Teste de Integração:**
-  - Fluxo completo de criação de torcedor → login → registro de presença → estatísticas
+  - Fluxo completo: criação de torcedor → login → registro de presença → estatísticas
 
 ### 4.2 Critérios de Entrada
 - Ambiente de teste preparado
@@ -68,8 +69,6 @@
 
 ### 4.3 Critérios de Saída
 - Todos os casos de teste executados
-- Nenhum bug crítico não resolvido
-- Cobertura mínima de endpoints principais (>95%)
 - Relatório de testes gerado com Mochawesome
 
 ---
@@ -91,7 +90,7 @@
   - Passos
   - Resultado esperado
   - Pós-condições
-  - Prioridade (Alta 🔴 / Média 🟠 / Baixa 🟢)
+  - Prioridade (Alta 🔴 / Média 🟠 / Baixa 🟡)
 - **Cobertura:**
   - Autenticação, Torcedores, Jogos, Frequências
 
@@ -100,39 +99,22 @@
 ## 7. Riscos e Mitigações
 | Risco | Impacto | Mitigação |
 |-------|---------|-----------|
-| Banco em memória não persistente | Alto | Recriar dados antes de cada teste, usar fixtures JSON |
-| Erros de autenticação | Médio | Validar token JWT e testes de acesso restrito |
-| Dados duplicados em testes | Médio | Limpar arrays e usar dados únicos por teste |
-| Dependência de ambiente local | Médio | Garantir versão Node.js consistente e .env configurado |
+| Banco em memória não persistente | 🔴 Alto | Recriar dados antes de cada teste, usar fixtures JSON |
+| Erros de autenticação | 🟠 Médio | Validar token JWT e testes de acesso restrito |
+| Dados duplicados em testes | 🟠 Médio | Limpar arrays e usar dados únicos por teste |
+| Dependência de ambiente local | 🟠 Médio | Garantir versão Node.js consistente e .env configurado |
 
 ---
 
 ## 8. Responsabilidades
-- **QA:** Planejamento, execução de testes e geração de relatórios.
-- **Desenvolvimento:** Correção de bugs reportados.
-- **Gerência Técnica:** Aprovação do plano de teste e priorização de correções.
+- **QA:** Planejamento, execução de testes e geração de relatórios
+- **Desenvolvimento:** Correção de bugs reportados
 
 ---
 
-## 9. Cronograma
-| Atividade | Data Início | Data Fim |
-|-----------|------------|----------|
-| Preparação do ambiente de teste | 06/11/2025 | 06/11/2025 |
-| Criação de casos de teste | 06/11/2025 | 07/11/2025 |
-| Execução de testes funcionais | 07/11/2025 | 08/11/2025 |
-| Execução de testes de integração | 08/11/2025 | 09/11/2025 |
-| Análise de resultados e relatório | 09/11/2025 | 09/11/2025 |
-
----
-
-## 10. Entregáveis
+## 9. Entregáveis
 - Casos de teste detalhados (.md)
 - Relatórios de execução (Mochawesome)
 - Registro de bugs
-- Resumo de cobertura de testes
 
 ---
-
-## 11. Aprovação
-- Este plano de teste será aprovado após validação da gerência técnica e QA lead.
-
